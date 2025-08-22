@@ -1,5 +1,5 @@
 
-# PDF Manager — Advanced
+# PDF Manager
 
 A modern PDF management tool to organize, tag, and browse PDFs efficiently.
 
@@ -38,5 +38,6 @@ python main.py
 * Drag PDFs into the app or use "Add PDFs" button.
 * Right-click thumbnails for options: Open, Delete, Move, Tag, Metadata.
 * Create and switch groups via the top bar.
+
 
 
