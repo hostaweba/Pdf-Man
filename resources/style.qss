@@ -1,0 +1,140 @@
+/* ----------------------------
+   Main Window / Background
+---------------------------- */
+QMainWindow {
+    background: rgba(28, 28, 30, 230);
+}
+
+/* ----------------------------
+   ThumbnailCard (glass effect)
+---------------------------- */
+QFrame#thumb_card {
+    background-color: rgba(50, 50, 55, 180);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 15);
+    padding: 6px;
+    background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 rgba(60,60,65,180),
+        stop:1 rgba(45,45,50,180)
+    );
+}
+
+QFrame#thumb_card[selected='true'] {
+    border: 2px solid rgba(200, 200, 200, 180);
+    background-color: rgba(70, 70, 75, 200);
+}
+
+QFrame#thumb_card:hover {
+    border: 2px solid rgba(180, 180, 180, 180);
+    background-color: rgba(75, 75, 80, 220);
+}
+
+/* ----------------------------
+   Labels inside cards
+---------------------------- */
+QLabel {
+    color: #e0e0e0;
+}
+
+QLabel#name_lbl {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 10pt;
+}
+
+QLabel#tags_lbl {
+    color: #b0b0b0;
+    font-size: 9pt;
+}
+
+/* ----------------------------
+   Buttons (modern dark glassy)
+---------------------------- */
+QPushButton {
+    background-color: rgba(65, 65, 70, 160);
+    color: #eee;
+    border: 1px solid rgba(255, 255, 255, 15);
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: rgba(85, 85, 90, 180);
+    border-color: rgba(200, 200, 200, 180);
+}
+
+QPushButton:pressed {
+    background-color: rgba(55, 55, 60, 180);
+}
+
+/* ----------------------------
+   LineEdit & ComboBox (modern dark)
+---------------------------- */
+QLineEdit, QComboBox {
+    background-color: rgba(55, 55, 60, 180);
+    color: #eee;
+    border: 1px solid rgba(255, 255, 255, 15);
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border: 1px solid rgba(200, 200, 200, 180);
+}
+
+/* ----------------------------
+   ScrollArea & ScrollBar (thin modern)
+---------------------------- */
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+QScrollBar:vertical, QScrollBar:horizontal {
+    background: transparent;
+    width: 8px;
+    height: 8px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal {
+    background: rgba(160, 160, 160, 150);
+    min-height: 20px;
+    min-width: 20px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover, QScrollBar::handle:horizontal:hover {
+    background: rgba(200, 200, 200, 180);
+}
+
+QScrollBar::add-line, QScrollBar::sub-line {
+    height: 0px;
+    width: 0px;
+}
+
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: none;
+}
+
+/* ----------------------------
+   Tooltips
+---------------------------- */
+QToolTip {
+    background-color: rgba(60, 60, 65, 220);
+    color: #fff;
+    border: 1px solid rgba(200, 200, 200, 180);
+    border-radius: 6px;
+    padding: 4px;
+}
+
+/* ----------------------------
+   General hover effect for cards
+---------------------------- */
+QFrame#thumb_card:hover {
+    qproperty-opacity: 0.95;
+    /* subtle light overlay for hover */
+    background-color: rgba(80, 80, 85, 220);
+}

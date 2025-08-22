@@ -1,0 +1,61 @@
+{
+  "groups": {
+    "Default": [
+      {
+        "name": "th.th_delhi.21_08_2025.pdf",
+        "path": "C:\\Users\\imwyn\\Downloads\\th.th_delhi.21_08_2025.pdf",
+        "thumbnail": "C:\\Users\\imwyn\\OneDrive\\Desktop\\Pdf-Man\\utils\\..\\resources\\thumbnails\\e3d3ad0f9159eb6b445e26ae39f2f93c.png",
+        "pages": 20,
+        "tags": [],
+        "date_added": "2025-08-22T11:18:16.018913"
+      },
+      {
+        "name": "th.th_international.21_08_2025.pdf",
+        "path": "C:\\Users\\imwyn\\Downloads\\th.th_international.21_08_2025.pdf",
+        "thumbnail": "C:\\Users\\imwyn\\OneDrive\\Desktop\\Pdf-Man\\utils\\..\\resources\\thumbnails\\ded8dc3f0b6d5bb4dce8c11186c94009.png",
+        "pages": 18,
+        "tags": [],
+        "date_added": "2025-08-22T11:18:16.798394"
+      }
+    ],
+    "News Paper": [
+      {
+        "name": "th.th_delhi.21_08_2025.pdf",
+        "path": "C:\\Users\\imwyn\\Downloads\\th.th_delhi.21_08_2025.pdf",
+        "thumbnail": "C:\\Users\\imwyn\\OneDrive\\Desktop\\Pdf-Man\\utils\\..\\resources\\thumbnails\\e3d3ad0f9159eb6b445e26ae39f2f93c.png",
+        "pages": 20,
+        "tags": [],
+        "date_added": "2025-08-22T11:18:34.669785"
+      },
+      {
+        "name": "th.th_international.21_08_2025.pdf",
+        "path": "C:\\Users\\imwyn\\Downloads\\th.th_international.21_08_2025.pdf",
+        "thumbnail": "C:\\Users\\imwyn\\OneDrive\\Desktop\\Pdf-Man\\utils\\..\\resources\\thumbnails\\ded8dc3f0b6d5bb4dce8c11186c94009.png",
+        "pages": 18,
+        "tags": [],
+        "date_added": "2025-08-22T11:18:34.673791"
+      }
+    ],
+    "Medical": [
+      {
+        "name": "Psychiatric Mental Health Nursing Concepts of Care in Evidence-Based Practice by Mary C. Townsend DSN  PMHCNS-BC (z-lib.org).pdf",
+        "path": "C:\\Users\\imwyn\\Downloads\\Psychiatric Mental Health Nursing Concepts of Care in Evidence-Based Practice by Mary C. Townsend DSN  PMHCNS-BC (z-lib.org).pdf",
+        "thumbnail": "C:\\Users\\imwyn\\OneDrive\\Desktop\\Pdf-Man\\utils\\..\\resources\\thumbnails\\6df2ddff6bfdcb35b99102557d0614e4.png",
+        "pages": 1009,
+        "tags": [],
+        "date_added": "2025-08-22T11:18:48.202146"
+      }
+    ],
+    "Programming": [
+      {
+        "name": "progit.pdf",
+        "path": "C:\\Users\\imwyn\\Downloads\\progit.pdf",
+        "thumbnail": "C:\\Users\\imwyn\\OneDrive\\Desktop\\Pdf-Man\\utils\\..\\resources\\thumbnails\\b9ed1ba4bcbbdaf5024e0bb5373f44fa.png",
+        "pages": 501,
+        "tags": [],
+        "date_added": "2025-08-22T11:18:56.885631"
+      }
+    ]
+  },
+  "active_group": "Programming"
+}
